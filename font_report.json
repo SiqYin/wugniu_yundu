@@ -3354,6 +3354,7 @@
    "U+7AA8-7AAA",
    "U+7AAC",
    "U+7AAE-7AB0",
+   "U+7AB3",
    "U+7AB5-7AB6",
    "U+7AB8",
    "U+7ABA",
@@ -5260,7 +5261,7 @@
    "U+30EDE",
    "U+31B9C"
   ],
-  "mb": 1.97
+  "mb": 1.98
  },
  {
   "file": "wk-ext.woff2",
