@@ -286,7 +286,7 @@ WU = {
  "cp_none": "這個字在本韻查不到讀音。",
 
  # ---------- 音系簡介（浮窗內容與字音查詢網站一致） ----------
- "phon_intro": "<a href=\"#\" onclick=\"openPhon();return false;\">請撳箇搭以瞭解蘇滬混合腔</a>",
+ "phon_intro": "<button type=\"button\" class=\"phon-btn\" onclick=\"openPhon();return false;\">請撳箇搭以瞭解蘇滬混合腔</button>",
 
  "list_sep": "、",
 }
@@ -615,8 +615,8 @@ EN = {
 
  # ---------- Phonology note (panel content identical to the lookup site) ----------
  "phon_intro": "<strong>Note:</strong> \"common language\" here refers to a hybrid accent blending "
-               "Suzhounese and Shanghainese (<a href=\"#\" onclick=\"openPhon();return false;\">"
-               "click to learn more</a>).",
+               "Suzhounese and Shanghainese (<button type=\"button\" class=\"phon-btn\" onclick=\"openPhon();return false;\">"
+               "click to learn more</button>).",
 
  "list_sep": ", ",
 }
@@ -920,7 +920,7 @@ JA = {
 
  # ---------- 音韻体系の注記（枠内の内容は字音検索サイトと同一） ----------
  "phon_intro": "<strong>注：</strong> ここで言う「共通語」とは、蘇州語と上海語の混合アクセントを指します。 "
-               "(<a href=\"#\" onclick=\"openPhon();return false;\">クリックして詳細を見る</a>).",
+               "(<button type=\"button\" class=\"phon-btn\" onclick=\"openPhon();return false;\">クリックして詳細を見る</button>).",
 
  "list_sep": "・",
 }
