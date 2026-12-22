@@ -1162,6 +1162,7 @@ function renderChrome(){
   document.getElementById('i-sec-bars').textContent     = t('sec_bars');
   document.getElementById('i-sec-notes').textContent    = t('sec_notes');
   document.getElementById('i-ini-title').textContent    = t('ini_title');
+  document.getElementById('i-tone-title').textContent   = t('tone_title');
   document.getElementById('i-ini-note').textContent     = n('ini_24_note', {n: SCHEME.initial_order.length});
   renderPfChrome();
 
@@ -2389,6 +2390,7 @@ HTML = """<!DOCTYPE html>
 </section>
 
 <section class="phon-overview">
+<h2 id="i-sec-overview"></h2>
 <div class="stats" id="i-stats"></div>
 <div class="phon-pair">
 <div class="phon-card">
@@ -2397,7 +2399,7 @@ HTML = """<!DOCTYPE html>
 <p class="sub" id="i-ini-note"></p>
 </div>
 <div class="phon-card">
-<h2 id="i-sec-overview"></h2>
+<h3 class="subcls" id="i-tone-title"></h3>
 <div class="tw tone-wrap">
 <table class="units" id="i-tonetable"></table>
 </div>
