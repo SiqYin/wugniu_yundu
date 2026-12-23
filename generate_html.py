@@ -285,7 +285,7 @@ section.posfind{
 section.posfind h3.subcls{background:var(--md-primary-container);color:var(--md-on-primary-container);margin:0 auto 12px;}
 .sameform{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap;max-width:720px;margin:0 auto;}
 .sameform input{
-  flex:1 1 auto;min-width:0;max-width:620px;width:auto;padding:11px 20px;font-size:1rem;font-family:var(--wk);
+  flex:1 1 0;min-width:0;max-width:620px;width:auto;padding:11px 20px;font-size:1rem;font-family:var(--wk);
   color:var(--md-on-surface);background:var(--md-surface-container-high);
   border:2px solid transparent;border-radius:999px;outline:none;
   transition:background .25s var(--ease-soft),border-color .25s var(--ease-soft),box-shadow .25s var(--ease-soft);
@@ -660,7 +660,6 @@ a.rname{text-decoration:none;color:inherit;}
   .tools button{min-height:44px;}
   #i-pf-hint{min-height:calc(1.65em * 2);}
   section.posfind .sameform{gap:8px;}
-  #pfInput{width:100%;}
   .pfrow{gap:4px 10px;}
   .pfpos{min-width:0;flex:1 0 100%;}
 }
@@ -677,7 +676,7 @@ a.rname{text-decoration:none;color:inherit;}
   h1 small{font-size:.52em;}
   .pill-btn{font-size:.78rem;padding:8px 13px;}
   .lang-menu button{padding:8px 13px;font-size:.82rem;}
-  .phonintro{font-size:.78rem;min-height:calc(1.75em * 2);}
+  .phonintro{font-size:.78rem;min-height:calc(1.75em * 2 + 4px);}
   .sub{font-size:.76rem;padding:4px 12px;border-radius:18px;min-height:calc(1.6em * 2 + 10px);}
   .tools button{font-size:.78rem;padding:6px 10px;height:66px;min-height:0;}
   #i-pf-hint{min-height:calc(1.65em * 2);}

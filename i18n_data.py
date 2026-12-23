@@ -618,7 +618,7 @@ EN = {
  # ---------- Phonology note (panel content identical to the lookup site) ----------
  "phon_intro": "<strong>Note:</strong> \"common language\" here refers to a hybrid accent blending "
                "Suzhounese and Shanghainese (<button type=\"button\" class=\"phon-btn\" onclick=\"openPhon();return false;\">"
-               "click to learn more</button>).",
+               "Click to learn about the common language</button>).",
 
  "list_sep": ", ",
 }
@@ -923,7 +923,7 @@ JA = {
 
  # ---------- 音韻体系の注記（枠内の内容は字音検索サイトと同一） ----------
  "phon_intro": "<strong>注：</strong> ここで言う「共通語」とは、蘇州語と上海語の混合アクセントを指します。 "
-               "(<button type=\"button\" class=\"phon-btn\" onclick=\"openPhon();return false;\">クリックして詳細を見る</button>).",
+               "(<button type=\"button\" class=\"phon-btn\" onclick=\"openPhon();return false;\">共通語について詳しく見る</button>).",
 
  "list_sep": "・",
 }
