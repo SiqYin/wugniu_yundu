@@ -274,7 +274,7 @@ table.itbl td.icell{min-width:3.2em;}
 table.itbl span.iname{display:block;font-weight:700;font-size:.98rem;color:var(--md-on-surface);font-family:var(--wk);line-height:1.25;}
 table.itbl span.ilab{display:block;font-family:var(--ipa);font-size:.78rem;color:var(--md-on-surface-variant);line-height:1.25;}
 table.itbl td.izero{background:var(--md-surface-container-low);}
-table.itbl tr.iznote td{background:var(--md-surface-container-low);color:var(--md-on-surface-variant);font-size:.8rem;text-align:center;letter-spacing:.03em;border:0;}
+table.itbl tr.iznote td{background:var(--md-surface-container-low);color:var(--md-on-surface-variant);font-size:.8rem;text-align:left;letter-spacing:0;line-height:1.65;border:0;}
 
 /* ───── Hero: position lookup ───── */
 section.posfind{
@@ -631,7 +631,7 @@ a.rname{text-decoration:none;color:inherit;}
 .phon-card #tbl-initials span.iname{font-size:1.04rem;}
 .phon-card #tbl-initials span.ilab{font-size:.86rem;}
 .phon-card #tbl-initials td.iwei{padding:7px 9px;font-size:.86rem;}
-.phon-card #tbl-initials tr.iznote td{font-size:.86rem;padding:9px;}
+.phon-card #tbl-initials tr.iznote td{font-size:.86rem;padding:9px;line-height:1.65;}
 .phon-card #i-ini-note{margin:12px auto 0!important;display:table;text-align:center;font-size:.82rem;}
 .phon-card .tw.tone-wrap{
   display:block;width:100%!important;max-width:100%;margin:0;border:0;border-radius:0;
@@ -1479,8 +1479,8 @@ function renderInitials(){
     for (var i = byWei[w].length; i < ncol; i++) tds.push('<td class="icell iempty"></td>');
     rows.push('<tr>' + tds.join('') + '</tr>');
   });
-  /* 零聲母的清濁說明放在表末一整行（用戶：只說有清濁之分，不作解釋） */
-  rows.push('<tr class="iznote"><td colspan="' + (ncol + 1) + '">' + esc(t('ini_zero_note')) + '</td></tr>');
+  /* 零聲母的清濁說明放在表末一整行（含清濁定義與濁零聲母說明；\n 換成 <br>） */
+  rows.push('<tr class="iznote"><td colspan="' + (ncol + 1) + '">' + esc(t('ini_zero_note')).replace(/\n/g, '<br>') + '</td></tr>');
   document.getElementById('tbl-initials').innerHTML =
       '<table class="itbl"><tbody>' + rows.join('') + '</tbody></table>';
 }

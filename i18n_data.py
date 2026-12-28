@@ -42,7 +42,7 @@ WU = {
  "tone_title": "聲調表",
  "ini_col_name": "聲母",
  "ini_col_ipa": "注音",
- "ini_zero_note": "零聲母有清濁之分",
+ "ini_zero_note": "零聲母分清濁：陰平・陰上・陰去・陰入為清零，陽平・陽上去・陽入為濁零。濁零聲母在音位分析上是一個 ɦ（和匣母發音相同），但在實際語流中一般忽略。\n清零母與濁零母在音位分析上的不同，是零聲母在本韻圖中分清濁的主要原因；而濁零聲母是屬於零聲母、而非匣母的原因，則是兩者在實際語流中有顯著差異，濁零聲母在實際發音中更接近零聲母。",
  "ini_24_note": "全站 {n} 個聲母（含零聲母）。",
 
  "st_initials": "聲母", "st_finals": "韻母", "st_rhymes": "韻（按韻基分）",
@@ -331,7 +331,7 @@ EN = {
  "tone_title": "Tone table",
  "ini_col_name": "Initial",
  "ini_col_ipa": "Symbol",
- "ini_zero_note": "the zero initial has voiced and voiceless kinds",
+ "ini_zero_note": "The zero initial is divided into voiceless and voiced: the yin tones (陰平, 陰上, 陰去, 陰入) take the voiceless zero initial (清零), and the yang tones (陽平, 陽上去, 陽入) take the voiced zero initial (濁零). The voiced zero initial is phonemically ɦ (the same sound as 匣), but it is generally ignored in actual speech.\nThe phonemic difference between the voiceless and voiced zero initials is the main reason the zero initial is divided into voiceless and voiced in this rhyme chart. The voiced zero initial belongs to the zero initial rather than to 匣 because the two differ noticeably in actual speech: the voiced zero initial is actually pronounced closer to the zero initial.",
  "ini_24_note": "{n} initials in all (the zero initial included).",
 
  "st_initials": "initials", "st_finals": "finals", "st_rhymes": "rhymes (by base)",
@@ -661,7 +661,7 @@ JA = {
  "tone_title": "声調表",
  "ini_col_name": "声母",
  "ini_col_ipa": "転写",
- "ini_zero_note": "零声母に清濁がある",
+ "ini_zero_note": "ゼロ声母には清濁の区別がある：陰平・陰上・陰去・陰入は清零、陽平・陽上去・陽入は濁零とする。濁零声母は音素分析上は ɦ（匣母と同じ音）であるが、実際の話し言葉では一般に無視される。\n清零母と濁零母の音素分析上の違いが、本韻図でゼロ声母を清濁に分ける主な理由である。濁零声母が匣母ではなくゼロ声母に属するのは、両者が実際の話し言葉で明らかに異なり、濁零声母の実際の発音がゼロ声母に近いからである。",
  "ini_24_note": "声母は {n} 種（零声母を含む）。",
 
  "st_initials": "声母", "st_finals": "韻母", "st_rhymes": "韻（韻基による）",
