@@ -353,15 +353,23 @@ def main():
     # ---- 「音节 → 韻圖位置」對照表（給字音查詢網站與本站搜索條用）----
     # 位置串格式：<聲母><韻目><呼><聲調>，如 san1 → 心打開陰平、yuq8 → 濁零月撮陽入。
     # 聲母部分：零聲母要分清濁（陰調 1357 清零、陽調 268 濁零），非零聲母直接用名稱。
-    def ini_label(ini, tone):
+    # 特例四韻（韻母 m／n／ng／er）不能按常規小韻強行區分聲母和韻母：不標清零／濁零，
+    # 呼位「特」改置於末尾括注（如 er1 → 而陰平（特））。
+    SPECIAL_FINALS = {"m", "n", "ng", "er"}
+    def ini_label(ini, fin, tone):
         if ini:
             return INITIALS[ini][1]
+        if fin in SPECIAL_FINALS:
+            return ""
         return "清零" if tone in CLEAR_ZERO_TONES else "濁零"
 
     syl_pos = {}
     for (ini, fin, tone), v in inst.items():
         name, hu = fin_slot[fin]
-        pos = ini_label(ini, tone) + name + hu + TONE_INFO[tone][0]
+        if fin in SPECIAL_FINALS:
+            pos = name + TONE_INFO[tone][0] + "（特）"
+        else:
+            pos = ini_label(ini, fin, tone) + name + hu + TONE_INFO[tone][0]
         for _c, s in v["chars"]:
             key = s + tone
             if pos not in syl_pos.setdefault(key, []):

@@ -42,7 +42,7 @@ WU = {
  "tone_title": "聲調表",
  "ini_col_name": "聲母",
  "ini_col_ipa": "注音",
- "ini_zero_note": "零聲母分清濁：陰平・陰上・陰去・陰入為清零，陽平・陽上去・陽入為濁零。濁零聲母在音位分析上是一個 ɦ（和匣母發音相同），但在實際語流中一般忽略。\n清零母與濁零母在音位分析上的不同，是零聲母在本韻圖中分清濁的主要原因；而濁零聲母是屬於零聲母、而非匣母的原因，則是兩者在實際語流中有顯著差異，濁零聲母在實際發音中更接近零聲母。",
+ "ini_zero_note": "零聲母分清濁：陰平・陰上・陰去・陰入為清零，陽平・陽上去・陽入為濁零。濁零聲母在音位分析上是一個 ɦ（和匣母發音相同），但在實際語流中一般忽略。\n清零母與濁零母在音位分析上的不同，是零聲母在本韻圖中分清濁的主要原因；而濁零聲母是屬於零聲母、而非匣母的原因，則是兩者在實際語流中有顯著差異，濁零聲母在實際發音中更接近零聲母。\n特例四韻（嘸、唔、五、而）不能按常規小韻強行區分聲母和韻母，所以不標清零／濁零；呼位「特」改置於末尾括注，格位名作「韻目＋聲調（特）」（如 er1 → 而陰平（特））。",
  "ini_24_note": "全站 {n} 個聲母（含零聲母）。",
 
  "st_initials": "聲母", "st_finals": "韻母", "st_rhymes": "韻（按韻基分）",
@@ -194,7 +194,7 @@ WU = {
  "n5": "<b>四、特例四韻是怎麼來的。</b>嘸 <code>m</code>〔m̩〕、唔 <code>n</code>〔n̩〕、"
        "五 <code>ng</code>〔ŋ̩〕、而 <code>er</code>〔əl〕這四個韻，聲調屬於舒聲，"
        "但元音自成一套，沒有介音可言，<b>不分開合齊撮</b>，所以另外歸為「特例」一類，"
-       "各只有一個呼位，不跟四呼混在一起列。",
+       "各只有一個呼位，不跟四呼混在一起列。特例韻不能按常規小韻強行區分聲母和韻母，因此格位名不標清零／濁零，「特」置於末尾括注，作「韻目＋聲調（特）」（如 er1 而陰平（特）、m2 嘸陽平（特））。",
  "n6": "<b>五、合法音節一共幾條。</b>字典和輸入方案裡的讀音，去重之後是 <b>{strings}</b> 條，"
        "分成三類：其中 <b>{syll}</b> 條是單音節而且標了聲調的，"
        "已經<b>全部收進圖裡</b>，一格一條；"
@@ -331,7 +331,7 @@ EN = {
  "tone_title": "Tone table",
  "ini_col_name": "Initial",
  "ini_col_ipa": "Symbol",
- "ini_zero_note": "The zero initial is divided into voiceless and voiced: the yin tones (陰平, 陰上, 陰去, 陰入) take the voiceless zero initial (清零), and the yang tones (陽平, 陽上去, 陽入) take the voiced zero initial (濁零). The voiced zero initial is phonemically ɦ (the same sound as 匣), but it is generally ignored in actual speech.\nThe phonemic difference between the voiceless and voiced zero initials is the main reason the zero initial is divided into voiceless and voiced in this rhyme chart. The voiced zero initial belongs to the zero initial rather than to 匣 because the two differ noticeably in actual speech: the voiced zero initial is actually pronounced closer to the zero initial.",
+ "ini_zero_note": "The zero initial is divided into voiceless and voiced: the yin tones (陰平, 陰上, 陰去, 陰入) take the voiceless zero initial (清零), and the yang tones (陽平, 陽上去, 陽入) take the voiced zero initial (濁零). The voiced zero initial is phonemically ɦ (the same sound as 匣), but it is generally ignored in actual speech.\nThe phonemic difference between the voiceless and voiced zero initials is the main reason the zero initial is divided into voiceless and voiced in this rhyme chart. The voiced zero initial belongs to the zero initial rather than to 匣 because the two differ noticeably in actual speech: the voiced zero initial is actually pronounced closer to the zero initial.\nThe four special rhymes (嘸, 唔, 五, 而) cannot be forced into an initial–final split like ordinary xiaoyun, so they carry no 清零／濁零 prefix; 特 is moved to a bracketed note at the end, and the label reads “rhyme + tone（特）” (e.g. er1 → 而陰平（特）).",
  "ini_24_note": "{n} initials in all (the zero initial included).",
 
  "st_initials": "initials", "st_finals": "finals", "st_rhymes": "rhymes (by base)",
@@ -505,7 +505,10 @@ EN = {
        "唔 <code>n</code> [n̩], 五 <code>ng</code> [ŋ̩] and 而 <code>er</code> [əl] have unchecked "
        "tones, but their vowels form a set of their own with no medial, so they <b>take no part in "
        "the four divisions</b> and are classed as “special”, each with a single slot, listed apart "
-       "from the four divisions.",
+       "from the four divisions. Special rhymes cannot be forced into an initial–final "
+       "split like ordinary xiaoyun, so their cell labels carry no 清零／濁零 prefix; "
+       "特 is moved to a bracketed note at the end, and the label reads “rhyme + "
+       "tone（特）” (e.g. er1 而陰平（特）, m2 嘸陽平（特）).",
  "n6": "<b>5. How many legal syllables there are.</b> Deduplicated, the readings in the dictionary "
        "and the input scheme come to <b>{strings}</b> strings in three kinds: <b>{syll}</b> are "
        "monosyllabic and carry a tone, and <b>all of them are in the charts</b>, one cell each; "
@@ -661,7 +664,7 @@ JA = {
  "tone_title": "声調表",
  "ini_col_name": "声母",
  "ini_col_ipa": "転写",
- "ini_zero_note": "ゼロ声母には清濁の区別がある：陰平・陰上・陰去・陰入は清零、陽平・陽上去・陽入は濁零とする。濁零声母は音素分析上は ɦ（匣母と同じ音）であるが、実際の話し言葉では一般に無視される。\n清零母と濁零母の音素分析上の違いが、本韻図でゼロ声母を清濁に分ける主な理由である。濁零声母が匣母ではなくゼロ声母に属するのは、両者が実際の話し言葉で明らかに異なり、濁零声母の実際の発音がゼロ声母に近いからである。",
+ "ini_zero_note": "ゼロ声母には清濁の区別がある：陰平・陰上・陰去・陰入は清零、陽平・陽上去・陽入は濁零とする。濁零声母は音素分析上は ɦ（匣母と同じ音）であるが、実際の話し言葉では一般に無視される。\n清零母と濁零母の音素分析上の違いが、本韻図でゼロ声母を清濁に分ける主な理由である。濁零声母が匣母ではなくゼロ声母に属するのは、両者が実際の話し言葉で明らかに異なり、濁零声母の実際の発音がゼロ声母に近いからである。\n特例の四韻（嘸・唔・五・而）は通常の小韻のように声母と韻母を無理に分けられないため、清零・濁零を付けず、「特」は末尾に括弧書きし、格位名は「韻目＋声調（特）」とする（例：er1 → 而陰平（特））。",
  "ini_24_note": "声母は {n} 種（零声母を含む）。",
 
  "st_initials": "声母", "st_finals": "韻母", "st_rhymes": "韻（韻基による）",
@@ -818,7 +821,9 @@ JA = {
  "n5": "<b>四、特例の四韻の由来。</b>嘸 <code>m</code>〔m̩〕・唔 <code>n</code>〔n̩〕・"
        "五 <code>ng</code>〔ŋ̩〕・而 <code>er</code>〔əl〕の四韻は、声調は舒声に属するが、"
        "母音が独自の体系をなし、介音もないため<b>開合斉撮に分かれず</b>、"
-       "「特例」という別の類にまとめた。それぞれ呼位は一つだけで、四呼とは混ぜて並べない。",
+       "「特例」という別の類にまとめた。それぞれ呼位は一つだけで、四呼とは混ぜて並べない。"
+       "特例韻は通常の小韻のように声母と韻母を無理に分けられないため、格位名に清零・濁零を付けず、"
+       "「特」は末尾に括弧書きし「韻目＋声調（特）」とする（例：er1 而陰平（特）、m2 嘸陽平（特））。",
  "n6": "<b>五、合法音節はいくつあるか。</b>字典と入力方案の読みは、重複を除くと <b>{strings}</b> 条で、"
        "三つに分かれる。<b>{syll}</b> 条は単音節で声調があり、<b>すべて図に収めてある</b>（一枠一条）。"
        "別に <b>{n_untone}</b> 条は単音節だが声調の記載がなく（{list_untone}）、"

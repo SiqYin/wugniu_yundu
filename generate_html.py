@@ -1764,9 +1764,13 @@ function renderSame(raw, out){
 var PF_TOKEN = 0, PF_LAST = '', PF_HL = '';
 
 /* 位置字串：聲母（或清零／濁零）＋韻目＋呼＋聲調名。
+   特例四韻（呼位「特」）不能按常規小韻強行區分聲母和韻母，不標清零／濁零，
+   「特」改置於末尾括注：韻目＋聲調（特），如 而陰平（特）。
    聲母名、韻目、呼、調名都是韻圖本身的專有名，三語一律不譯，
    所以這裡直接取 SCHEME 裡的中文，不走 t()。 */
 function posLabel(c){
+  if (c.hu === '特')
+    return RH[c.ri].name + SCHEME.tone_info[c.tone][0] + '（特）';
   var ini = c.ini ? SCHEME.initials[c.ini][1]
                   : (SCHEME.clear_zero_tones.indexOf(c.tone) >= 0 ? '清零' : '濁零');
   return ini + RH[c.ri].name + c.hu + SCHEME.tone_info[c.tone][0];
